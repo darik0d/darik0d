@@ -24,7 +24,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darik0d/darik0d/main/assets/readout-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/darik0d/darik0d/main/assets/readout-light.svg">
-    <img alt="darik0d, also known as O'Daria. Freelance, available from September. Open for work — o-daria.com" src="https://raw.githubusercontent.com/darik0d/darik0d/main/assets/readout-dark.svg" width="100%">
+    <img alt="darik0d, also known as O'Daria. Freelance, available from January. Open for work — o-daria.com" src="https://raw.githubusercontent.com/darik0d/darik0d/main/assets/readout-dark.svg" width="100%">
   </picture>
 </a>
 
